@@ -47,11 +47,11 @@ use TYPO3\CMS\Form\Domain\Finishers\Exception\FinisherException;
 final class SaveCompanyFinisher extends AbstractFinisher
 {
     public function __construct(
-        protected readonly CompanyAccessService $companyAccessService,
-        protected readonly CompanyFormDataMapper $companyFormDataMapper,
-        protected readonly CompanyRecordService $companyRecordService,
-        protected readonly PluginSettingsService $pluginSettingsService,
-        protected readonly ModerationLinkTokenService $moderationLinkTokenService,
+        private readonly CompanyAccessService $companyAccessService,
+        private readonly CompanyFormDataMapper $companyFormDataMapper,
+        private readonly CompanyRecordService $companyRecordService,
+        private readonly PluginSettingsService $pluginSettingsService,
+        private readonly ModerationLinkTokenService $moderationLinkTokenService,
     ) {}
 
     /**
@@ -83,7 +83,7 @@ final class SaveCompanyFinisher extends AbstractFinisher
     /**
      * @throws FinisherException
      */
-    protected function throwExceptionIfAccessIsDenied(string $denialReason, ServerRequestInterface $request): void
+    private function throwExceptionIfAccessIsDenied(string $denialReason, ServerRequestInterface $request): void
     {
         if ($denialReason === '') {
             return;
@@ -108,7 +108,7 @@ final class SaveCompanyFinisher extends AbstractFinisher
         );
     }
 
-    protected function getCompanyFormData(int $companyUid): CompanyFormData
+    private function getCompanyFormData(int $companyUid): CompanyFormData
     {
         $columns = $this->getDatabaseColumnMappings();
         $elements = $this->parseOption('elements');
@@ -125,7 +125,7 @@ final class SaveCompanyFinisher extends AbstractFinisher
     /**
      * @return array<string, int|string>
      */
-    protected function getDatabaseColumnMappings(): array
+    private function getDatabaseColumnMappings(): array
     {
         $mappings = $this->options['databaseColumnMappings'] ?? [];
         $columns = [];
@@ -139,7 +139,7 @@ final class SaveCompanyFinisher extends AbstractFinisher
         return $columns;
     }
 
-    protected function getDefaultPid(): int
+    private function getDefaultPid(): int
     {
         $request = $this->finisherContext->getRequest();
         $storagePids = $this->pluginSettingsService->getStoragePids($request);

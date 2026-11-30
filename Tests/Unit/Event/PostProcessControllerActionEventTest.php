@@ -25,13 +25,13 @@ use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
  */
 final class PostProcessControllerActionEventTest extends UnitTestCase
 {
-    protected PostProcessControllerActionEvent $subject;
+    private PostProcessControllerActionEvent $subject;
 
-    protected Company&MockObject $companyMock;
+    private Company&MockObject $companyMock;
 
-    protected Request&MockObject $requestMock;
+    private Request&MockObject $requestMock;
 
-    protected CompanyController&MockObject $companyControllerMock;
+    private CompanyController&MockObject $companyControllerMock;
 
     protected function setUp(): void
     {

@@ -38,15 +38,15 @@ use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
  */
 final class AddGlossaryEventListenerTest extends UnitTestCase
 {
-    protected AddGlossaryEventListener $subject;
+    private AddGlossaryEventListener $subject;
 
-    protected QueryResult&MockObject $queryResultMock;
+    private QueryResult&MockObject $queryResultMock;
 
-    protected GlossaryService $glossaryService;
+    private GlossaryService $glossaryService;
 
-    protected CompanyRepository&MockObject $companyRepositoryMock;
+    private CompanyRepository&MockObject $companyRepositoryMock;
 
-    protected PostProcessFluidVariablesEvent $event;
+    private PostProcessFluidVariablesEvent $event;
 
     protected function setUp(): void
     {

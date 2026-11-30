@@ -22,9 +22,9 @@ use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
  */
 final class PostProcessFluidVariablesEventTest extends UnitTestCase
 {
-    protected PostProcessFluidVariablesEvent $subject;
+    private PostProcessFluidVariablesEvent $subject;
 
-    protected Request&MockObject $requestMock;
+    private Request&MockObject $requestMock;
 
     protected function setUp(): void
     {

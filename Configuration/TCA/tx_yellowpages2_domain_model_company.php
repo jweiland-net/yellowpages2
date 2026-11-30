@@ -37,7 +37,7 @@ return [
                 --palette--;;telephoneFax, --palette--;;emailWebsite, contact_person, opening_times, description, fe_user,
                 --div--;yellowpages2.db:tabs.social, facebook, twitter, instagram,
                 --div--;yellowpages2.db:tabs.trades, main_trade, trades,
-                --div--;LLL:EXT:frontend/Resources/Private/Language/locallang_tca.xlf:pages.tabs.access,
+                --div--;core.form.tabs:access,
                 --palette--;LLL:EXT:frontend/Resources/Private/Language/locallang_tca.xlf:pages.palettes.access;access',
         ],
     ],
@@ -49,7 +49,7 @@ return [
         'telephoneFax' => ['showitem' => 'telephone, fax'],
         'emailWebsite' => ['showitem' => 'email, website'],
         'access' => [
-            'showitem' => 'starttime;LLL:EXT:frontend/Resources/Private/Language/locallang_ttc.xlf:starttime_formlabel,endtime;LLL:EXT:frontend/Resources/Private/Language/locallang_ttc.xlf:endtime_formlabel',
+            'showitem' => 'starttime;core.db.general:starttime,endtime;core.db.general:endtime',
         ],
     ],
     'columns' => [

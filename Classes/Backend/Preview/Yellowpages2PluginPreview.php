@@ -32,8 +32,8 @@ final class Yellowpages2PluginPreview extends StandardContentPreviewRenderer
     ];
 
     public function __construct(
-        protected FlexFormTools $flexFormTools,
-        protected ViewFactoryInterface $viewFactory,
+        private readonly FlexFormTools $flexFormTools,
+        private readonly ViewFactoryInterface $viewFactory,
     ) {
         parent::__construct();
     }
@@ -66,7 +66,7 @@ final class Yellowpages2PluginPreview extends StandardContentPreviewRenderer
     /**
      * @param array<string, mixed> $ttContentRecord
      */
-    protected function isValidPlugin(array $ttContentRecord): bool
+    private function isValidPlugin(array $ttContentRecord): bool
     {
         if (!isset($ttContentRecord['CType'])) {
             return false;
@@ -77,7 +77,7 @@ final class Yellowpages2PluginPreview extends StandardContentPreviewRenderer
     /**
      * @param array<string, mixed> $ttContentRecord
      */
-    protected function addPluginName(ViewInterface $view, array $ttContentRecord): void
+    private function addPluginName(ViewInterface $view, array $ttContentRecord): void
     {
         $langKey = sprintf(
             'plugin.%s.title',
@@ -94,7 +94,7 @@ final class Yellowpages2PluginPreview extends StandardContentPreviewRenderer
      * @param array<string, mixed> $ttContentRecord
      * @return array<string, mixed>
      */
-    protected function getPiFlexformData(array $ttContentRecord): array
+    private function getPiFlexformData(array $ttContentRecord): array
     {
         if (!empty($ttContentRecord['pi_flexform'] ?? '')) {
             return $this->flexFormTools->convertFlexFormContentToArray($ttContentRecord['pi_flexform']);
