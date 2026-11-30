@@ -34,13 +34,13 @@ use TYPO3\CMS\Form\Domain\Model\FormDefinition;
  *                factoryClass="JWeiland\Yellowpages2\Domain\Factory\ArrayFormFactory"/>
  */
 #[Autoconfigure(public: true, shared: false)]
-class ArrayFormFactory extends CoreArrayFormFactory
+final class ArrayFormFactory extends CoreArrayFormFactory
 {
     public function __construct(
-        protected readonly CompanyFormConfigurator $companyFormConfigurator,
-        protected readonly FormElementOptionsConfigurator $formElementOptionsConfigurator,
-        protected readonly RichTextFormElementConfigurator $richTextFormElementConfigurator,
-        protected readonly CompanyFormPrefiller $companyFormPrefiller,
+        private readonly CompanyFormConfigurator $companyFormConfigurator,
+        private readonly FormElementOptionsConfigurator $formElementOptionsConfigurator,
+        private readonly RichTextFormElementConfigurator $richTextFormElementConfigurator,
+        private readonly CompanyFormPrefiller $companyFormPrefiller,
     ) {}
 
     /**

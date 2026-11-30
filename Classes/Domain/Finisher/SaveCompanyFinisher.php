@@ -17,6 +17,7 @@ use JWeiland\Yellowpages2\Service\CompanyAccessService;
 use JWeiland\Yellowpages2\Service\CompanyRecordService;
 use JWeiland\Yellowpages2\Service\ModerationLinkTokenService;
 use JWeiland\Yellowpages2\Service\PluginSettingsService;
+use Psr\Http\Message\ServerRequestInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autoconfigure;
 use TYPO3\CMS\Core\Routing\PageArguments;
 use TYPO3\CMS\Form\Domain\Finishers\AbstractFinisher;
@@ -43,14 +44,14 @@ use TYPO3\CMS\Form\Domain\Finishers\Exception\FinisherException;
  * "SaveCompany.moderationToken".
  */
 #[Autoconfigure(public: true, shared: false)]
-class SaveCompanyFinisher extends AbstractFinisher
+final class SaveCompanyFinisher extends AbstractFinisher
 {
     public function __construct(
-        protected readonly CompanyAccessService $companyAccessService,
-        protected readonly CompanyFormDataMapper $companyFormDataMapper,
-        protected readonly CompanyRecordService $companyRecordService,
-        protected readonly PluginSettingsService $pluginSettingsService,
-        protected readonly ModerationLinkTokenService $moderationLinkTokenService,
+        private readonly CompanyAccessService $companyAccessService,
+        private readonly CompanyFormDataMapper $companyFormDataMapper,
+        private readonly CompanyRecordService $companyRecordService,
+        private readonly PluginSettingsService $pluginSettingsService,
+        private readonly ModerationLinkTokenService $moderationLinkTokenService,
     ) {}
 
     /**
@@ -59,7 +60,7 @@ class SaveCompanyFinisher extends AbstractFinisher
     protected function executeInternal(): ?string
     {
         $request = $this->finisherContext->getRequest();
-        $this->throwExceptionIfAccessIsDenied($this->companyAccessService->getDenialReason($request));
+        $this->throwExceptionIfAccessIsDenied($this->companyAccessService->getDenialReason($request), $request);
 
         $companyUid = $this->companyAccessService->getCompanyUid($request);
         $companyUid = $this->companyRecordService->save(
@@ -82,11 +83,22 @@ class SaveCompanyFinisher extends AbstractFinisher
     /**
      * @throws FinisherException
      */
-    protected function throwExceptionIfAccessIsDenied(string $denialReason): void
+    private function throwExceptionIfAccessIsDenied(string $denialReason, ServerRequestInterface $request): void
     {
         if ($denialReason === '') {
             return;
         }
+
+        // The logger is injected by LoggerAwareInterface of AbstractFinisher
+        $this->logger?->warning(
+            'The company form was submitted without permission. Nothing was stored.',
+            [
+                'companyUid' => $this->companyAccessService->getCompanyUid($request),
+                'feUserUid' => $this->companyAccessService->getFrontendUserUid(),
+                'denialReason' => $denialReason,
+                'invalidModerationToken' => $this->companyAccessService->hasInvalidModerationToken($request),
+            ],
+        );
 
         $this->finisherContext->cancel();
 
@@ -96,7 +108,7 @@ class SaveCompanyFinisher extends AbstractFinisher
         );
     }
 
-    protected function getCompanyFormData(int $companyUid): CompanyFormData
+    private function getCompanyFormData(int $companyUid): CompanyFormData
     {
         $columns = $this->getDatabaseColumnMappings();
         $elements = $this->parseOption('elements');
@@ -113,7 +125,7 @@ class SaveCompanyFinisher extends AbstractFinisher
     /**
      * @return array<string, int|string>
      */
-    protected function getDatabaseColumnMappings(): array
+    private function getDatabaseColumnMappings(): array
     {
         $mappings = $this->options['databaseColumnMappings'] ?? [];
         $columns = [];
@@ -127,7 +139,7 @@ class SaveCompanyFinisher extends AbstractFinisher
         return $columns;
     }
 
-    protected function getDefaultPid(): int
+    private function getDefaultPid(): int
     {
         $request = $this->finisherContext->getRequest();
         $storagePids = $this->pluginSettingsService->getStoragePids($request);

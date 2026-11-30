@@ -21,13 +21,13 @@ use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
 /**
  * Test case.
  */
-class PreProcessControllerActionEventTest extends UnitTestCase
+final class PreProcessControllerActionEventTest extends UnitTestCase
 {
-    protected PreProcessControllerActionEvent $subject;
+    private PreProcessControllerActionEvent $subject;
 
-    protected Request&MockObject $requestMock;
+    private Request&MockObject $requestMock;
 
-    protected Arguments&MockObject $argumentsMock;
+    private Arguments&MockObject $argumentsMock;
 
     protected function setUp(): void
     {

@@ -18,6 +18,7 @@ use Ssch\TYPO3Rector\CodeQuality\General\ExtEmConfRector;
 use Ssch\TYPO3Rector\Configuration\Typo3Option;
 use Ssch\TYPO3Rector\Set\Typo3LevelSetList;
 use Ssch\TYPO3Rector\Set\Typo3SetList;
+use Ssch\TYPO3Rector\TYPO314\v0\UseStrongerCryptographicAlgorithmForHMACRector;
 
 return RectorConfig::configure()
     ->withPaths([
@@ -38,11 +39,11 @@ return RectorConfig::configure()
     ->withSets([
         Typo3SetList::CODE_QUALITY,
         Typo3SetList::GENERAL,
-        Typo3LevelSetList::UP_TO_TYPO3_13,
+        Typo3LevelSetList::UP_TO_TYPO3_14,
     ])
     ->withPHPStanConfigs([Typo3Option::PHPSTAN_FOR_RECTOR_PATH])
     ->withConfiguredRule(ExtEmConfRector::class, [
-        ExtEmConfRector::TYPO3_VERSION_CONSTRAINT => '13.4.0-13.4.99',
+        ExtEmConfRector::TYPO3_VERSION_CONSTRAINT => '14.3.0-14.3.99',
         ExtEmConfRector::ADDITIONAL_VALUES_TO_BE_REMOVED => [],
     ])
     ->withImportNames(importShortClasses: false, removeUnusedImports: true)
@@ -54,6 +55,10 @@ return RectorConfig::configure()
         // Avoid stripping class types from mock properties to keep IDE autocomplete working in functional tests
         TypedPropertyFromCreateMockAssignRector::class => [
             '*/Tests/Functional/*',
+        ],
+        // The test creates legacy SHA1 tokens on purpose
+        UseStrongerCryptographicAlgorithmForHMACRector::class => [
+            '*/Tests/Unit/Service/ModerationLinkTokenServiceTest.php',
         ],
         '*Build/*',
         '*Resources/*',

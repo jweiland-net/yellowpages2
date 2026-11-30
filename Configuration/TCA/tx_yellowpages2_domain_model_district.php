@@ -11,7 +11,7 @@ declare(strict_types=1);
 
 return [
     'ctrl' => [
-        'title'    => 'LLL:EXT:yellowpages2/Resources/Private/Language/locallang_db.xlf:tx_yellowpages2_domain_model_district',
+        'title'    => 'yellowpages2.db:tx_yellowpages2_domain_model_district',
         'label' => 'district',
         'tstamp' => 'tstamp',
         'crdate' => 'crdate',
@@ -27,27 +27,26 @@ return [
             'starttime' => 'starttime',
             'endtime' => 'endtime',
         ],
-        'searchFields' => 'district,',
         'iconfile' => 'EXT:yellowpages2/Resources/Public/Icons/tx_yellowpages2_domain_model_district.svg',
     ],
     'types' => [
         '1' => [
             'showitem' => '
                 --palette--;;languageHidden, district,
-                --div--;LLL:EXT:frontend/Resources/Private/Language/locallang_tca.xlf:pages.tabs.access,
+                --div--;core.form.tabs:access,
                 --palette--;LLL:EXT:frontend/Resources/Private/Language/locallang_tca.xlf:pages.palettes.access;access',
         ],
     ],
     'palettes' => [
         'languageHidden' => ['showitem' => 'sys_language_uid, l10n_parent, hidden'],
         'access' => [
-            'showitem' => 'starttime;LLL:EXT:frontend/Resources/Private/Language/locallang_ttc.xlf:starttime_formlabel,endtime;LLL:EXT:frontend/Resources/Private/Language/locallang_ttc.xlf:endtime_formlabel',
+            'showitem' => 'starttime;core.db.general:starttime,endtime;core.db.general:endtime',
         ],
     ],
     'columns' => [
         'district' => [
             'exclude' => 1,
-            'label' => 'LLL:EXT:yellowpages2/Resources/Private/Language/locallang_db.xlf:tx_yellowpages2_domain_model_district.district',
+            'label' => 'yellowpages2.db:tx_yellowpages2_domain_model_district.district',
             'config' => [
                 'type' => 'input',
                 'size' => 30,
