@@ -18,6 +18,7 @@ use Ssch\TYPO3Rector\CodeQuality\General\ExtEmConfRector;
 use Ssch\TYPO3Rector\Configuration\Typo3Option;
 use Ssch\TYPO3Rector\Set\Typo3LevelSetList;
 use Ssch\TYPO3Rector\Set\Typo3SetList;
+use Ssch\TYPO3Rector\TYPO314\v0\UseStrongerCryptographicAlgorithmForHMACRector;
 
 return RectorConfig::configure()
     ->withPaths([
@@ -54,6 +55,10 @@ return RectorConfig::configure()
         // Avoid stripping class types from mock properties to keep IDE autocomplete working in functional tests
         TypedPropertyFromCreateMockAssignRector::class => [
             '*/Tests/Functional/*',
+        ],
+        // The test creates legacy SHA1 tokens on purpose
+        UseStrongerCryptographicAlgorithmForHMACRector::class => [
+            '*/Tests/Unit/Service/ModerationLinkTokenServiceTest.php',
         ],
         '*Build/*',
         '*Resources/*',
