@@ -124,7 +124,7 @@
       </trans-unit>
       <trans-unit id="pageBrowser">
         <source>Pagination</source>
-        <target state="needs-translation">Pagination</target>
+        <target state="translated">Paginierung</target>
       </trans-unit>
       <trans-unit id="pageBrowser.first" approved="yes">
         <source>First</source>
@@ -190,47 +190,47 @@
       </trans-unit>
       <trans-unit id="unauthorizedCompanyUser">
         <source>You are not allowed to edit company records that do not assigned to you.</source>
-        <target state="needs-translation">You are not allowed to edit company records that do not assigned to you.</target>
+        <target state="translated">Sie sind nicht berechtigt, Firmeneinträge zu bearbeiten, die Ihnen nicht zugewiesen sind.</target>
       </trans-unit>
       <trans-unit id="userGroupNotConfigured">
         <source>The user group, which is allowed to create companies, is not configured.</source>
-        <target state="needs-translation">The user group, which is allowed to create companies, is not configured.</target>
+        <target state="translated">Die Benutzergruppe, die Unternehmen erstellen darf, ist nicht konfiguriert.</target>
       </trans-unit>
       <trans-unit id="pluginNeedsLogin">
         <source>Please log in to create or edit companies.</source>
-        <target state="needs-translation">Please log in to create or edit companies.</target>
+        <target state="translated">Bitte melden Sie sich an, um Unternehmen zu erstellen oder zu bearbeiten.</target>
       </trans-unit>
       <trans-unit id="notAllowedToCreate">
         <source>You are not allowed to create companies.</source>
-        <target state="needs-translation">You are not allowed to create companies.</target>
+        <target state="translated">Sie sind nicht berechtigt, Unternehmen zu erstellen.</target>
       </trans-unit>
       <trans-unit id="richText.openInNewTab">
         <source>Open in a new tab</source>
-        <target state="needs-translation">Open in a new tab</target>
+        <target state="translated">In neuem Tab öffnen</target>
       </trans-unit>
       <trans-unit id="email.form.greeting">
         <source>Hello,</source>
-        <target state="needs-translation">Hello,</target>
+        <target state="translated">Hallo,</target>
       </trans-unit>
       <trans-unit id="email.form.edit">
         <source>Edit record</source>
-        <target state="needs-translation">Edit record</target>
+        <target state="translated">Datensatz bearbeiten</target>
       </trans-unit>
       <trans-unit id="email.form.activate">
         <source>Activate record</source>
-        <target state="needs-translation">Activate record</target>
+        <target state="translated">Datensatz wiederherstellen</target>
       </trans-unit>
       <trans-unit id="email.form.values">
         <source>These are the data of the created or edited record:</source>
-        <target state="needs-translation">These are the data of the created or edited record:</target>
+        <target state="translated">Dies sind die Daten des erstellten oder bearbeiteten Datensatzes:</target>
       </trans-unit>
       <trans-unit id="errorAddressInvalid.body">
         <source>The address you entered could not be found. Please check the spelling or provide more specific details (e.g., street number or zip code).</source>
-        <target state="needs-translation">The address you entered could not be found. Please check the spelling or provide more specific details (e.g., street number or zip code).</target>
+        <target state="translated">Die eingegebene Adresse konnte nicht gefunden werden. Bitte überprüfen Sie die Schreibweise oder geben Sie weitere Details an (z.B. Straßennummer oder Postleitzahl).</target>
       </trans-unit>
       <trans-unit id="confirmActivation.header">
         <source>Activate company</source>
-        <target state="needs-translation">Activate company</target>
+        <target state="translated">Firma aktivieren</target>
       </trans-unit>
       <trans-unit id="confirmActivation.description">
         <source>Please check the company. It will be visible in frontend after the activation.</source>
