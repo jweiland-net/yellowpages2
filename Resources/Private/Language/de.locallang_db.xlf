@@ -11,21 +11,21 @@
         <source>Inserts an industry directory. Above the industry directory you can use the a-z navigation to reduce the companies to its starting letter.</source>
         <target state="final">Fügt ein leichtgewichtiges Branchenverzeichnis ein. Über dem Branchenverzeichnis können Sie die a-z-Navigation verwenden, um die Unternehmen auf ihren Startbuchstaben zu reduzieren.</target>
       </trans-unit>
-      <trans-unit id="plugin.management.title">
+      <trans-unit id="plugin.management.title" approved="yes">
         <source>Industry Directory Management</source>
-        <target state="needs-translation">Industry Directory Management</target>
+        <target state="final">Branchenverzeichnis-Management</target>
       </trans-unit>
-      <trans-unit id="plugin.management.description">
+      <trans-unit id="plugin.management.description" approved="yes">
         <source>Inserts a form to let frontend users create, edit and manage their own business listings.</source>
-        <target state="needs-translation">Inserts a form to let frontend users create, edit and manage their own business listings.</target>
+        <target state="final">Fügt ein Formular ein, damit Frontend Benutzer ihre eigenen Geschäftseinträge erstellen, bearbeiten und verwalten können.</target>
       </trans-unit>
-      <trans-unit id="plugin.search.title">
+      <trans-unit id="plugin.search.title" approved="yes">
         <source>Industry Directory Search</source>
-        <target state="needs-translation">Industry Directory Search</target>
+        <target state="final">Branchenverzeichnissuche</target>
       </trans-unit>
-      <trans-unit id="plugin.search.description">
+      <trans-unit id="plugin.search.description" approved="yes">
         <source>Inserts a search form to find business listings by name and category.</source>
-        <target state="needs-translation">Inserts a search form to find business listings by name and category.</target>
+        <target state="final">Fügt ein Suchformular ein, um nach Namen und Kategorie zu suchen.</target>
       </trans-unit>
       <trans-unit id="tabs.trades" xml:space="preserve" approved="yes">
 				<source>Trades</source>
