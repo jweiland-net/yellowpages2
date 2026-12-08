@@ -3,153 +3,153 @@
   <file source-language="en" datatype="plaintext" original="EXT:yellowpages2/Resources/Private/Language/locallang_form.xlf" date="2026-11-17T12:00:00Z" product-name="yellowpages2" target-language="de">
     <header/>
     <body>
-      <trans-unit id="yellowpages2Company.renderingOptions.submitButtonLabel">
+      <trans-unit id="yellowpages2Company.renderingOptions.submitButtonLabel" approved="yes">
         <source>Save company</source>
-        <target state="needs-translation">Save company</target>
+        <target state="final">Firma speichern</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.company-data.properties.label">
+      <trans-unit id="yellowpages2Company.element.company-data.properties.label" approved="yes">
         <source>Company</source>
-        <target state="needs-translation">Company</target>
+        <target state="final">Firma</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.company-data.renderingOptions.nextButtonLabel">
+      <trans-unit id="yellowpages2Company.element.company-data.renderingOptions.nextButtonLabel" approved="yes">
         <source>Next step: position on the map</source>
-        <target state="needs-translation">Next step: position on the map</target>
+        <target state="final">Nächster Schritt: Position auf der Karte</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.map.properties.label">
+      <trans-unit id="yellowpages2Company.element.map.properties.label" approved="yes">
         <source>Position on the map</source>
-        <target state="needs-translation">Position on the map</target>
+        <target state="final">Position auf der Karte</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.map.renderingOptions.previousButtonLabel">
+      <trans-unit id="yellowpages2Company.element.map.renderingOptions.previousButtonLabel" approved="yes">
         <source>Back to the company data</source>
-        <target state="needs-translation">Back to the company data</target>
+        <target state="final">Zurück zu den Unternehmensdaten</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.company.properties.label">
+      <trans-unit id="yellowpages2Company.element.company.properties.label" approved="yes">
         <source>Company</source>
-        <target state="needs-translation">Company</target>
+        <target state="final">Firma</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.street.properties.label">
+      <trans-unit id="yellowpages2Company.element.street.properties.label" approved="yes">
         <source>Street</source>
-        <target state="needs-translation">Street</target>
+        <target state="final">Straße</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.house-number.properties.label">
+      <trans-unit id="yellowpages2Company.element.house-number.properties.label" approved="yes">
         <source>House number</source>
-        <target state="needs-translation">House number</target>
+        <target state="final">Hausnummer</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.zip.properties.label">
+      <trans-unit id="yellowpages2Company.element.zip.properties.label" approved="yes">
         <source>Zip</source>
-        <target state="needs-translation">Zip</target>
+        <target state="final">PLZ</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.city.properties.label">
+      <trans-unit id="yellowpages2Company.element.city.properties.label" approved="yes">
         <source>City</source>
-        <target state="needs-translation">City</target>
+        <target state="final">Stadt</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.district.properties.label">
+      <trans-unit id="yellowpages2Company.element.district.properties.label" approved="yes">
         <source>District</source>
-        <target state="needs-translation">District</target>
+        <target state="final">Bezirk</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.district.properties.prependOptionLabel">
+      <trans-unit id="yellowpages2Company.element.district.properties.prependOptionLabel" approved="yes">
         <source>Please choose</source>
-        <target state="needs-translation">Please choose</target>
+        <target state="final">Bitte wählen</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.telephone.properties.label">
+      <trans-unit id="yellowpages2Company.element.telephone.properties.label" approved="yes">
         <source>Telephone</source>
-        <target state="needs-translation">Telephone</target>
+        <target state="final">Telefon</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.fax.properties.label">
+      <trans-unit id="yellowpages2Company.element.fax.properties.label" approved="yes">
         <source>Fax</source>
-        <target state="needs-translation">Fax</target>
+        <target state="final">Fax</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.email.properties.label">
+      <trans-unit id="yellowpages2Company.element.email.properties.label" approved="yes">
         <source>Email</source>
-        <target state="needs-translation">Email</target>
+        <target state="final">E-Mail</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.website.properties.label">
+      <trans-unit id="yellowpages2Company.element.website.properties.label" approved="yes">
         <source>Website</source>
-        <target state="needs-translation">Website</target>
+        <target state="final">Webseite</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.contact-person.properties.label">
+      <trans-unit id="yellowpages2Company.element.contact-person.properties.label" approved="yes">
         <source>Contact person</source>
-        <target state="needs-translation">Contact person</target>
+        <target state="final">Ansprechpartner</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.opening-times.properties.label">
+      <trans-unit id="yellowpages2Company.element.opening-times.properties.label" approved="yes">
         <source>Opening times</source>
-        <target state="needs-translation">Opening times</target>
+        <target state="final">Öffnungszeiten</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.description.properties.label">
+      <trans-unit id="yellowpages2Company.element.description.properties.label" approved="yes">
         <source>Description</source>
-        <target state="needs-translation">Description</target>
+        <target state="final">Beschreibung</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.barrier-free.properties.label">
+      <trans-unit id="yellowpages2Company.element.barrier-free.properties.label" approved="yes">
         <source>Barrier-free</source>
-        <target state="needs-translation">Barrier-free</target>
+        <target state="final">Barrierefrei</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.main-trade.properties.label">
+      <trans-unit id="yellowpages2Company.element.main-trade.properties.label" approved="yes">
         <source>Main trade</source>
-        <target state="needs-translation">Main trade</target>
+        <target state="final">Haupt-Branche</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.main-trade.properties.prependOptionLabel">
+      <trans-unit id="yellowpages2Company.element.main-trade.properties.prependOptionLabel" approved="yes">
         <source>Please choose</source>
-        <target state="needs-translation">Please choose</target>
+        <target state="final">Bitte wählen</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.trades.properties.label">
+      <trans-unit id="yellowpages2Company.element.trades.properties.label" approved="yes">
         <source>Further trades</source>
-        <target state="needs-translation">Further trades</target>
+        <target state="final">Weitere Branchen</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.trades.properties.elementDescription">
+      <trans-unit id="yellowpages2Company.element.trades.properties.elementDescription" approved="yes">
         <source>Choose up to two further trades</source>
-        <target state="needs-translation">Choose up to two further trades</target>
+        <target state="final">Wählen Sie bis zu zwei weitere Branchen</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.facebook.properties.label">
+      <trans-unit id="yellowpages2Company.element.facebook.properties.label" approved="yes">
         <source>Facebook</source>
-        <target state="needs-translation">Facebook</target>
+        <target state="final">Facebook</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.twitter.properties.label">
+      <trans-unit id="yellowpages2Company.element.twitter.properties.label" approved="yes">
         <source>Twitter</source>
-        <target state="needs-translation">Twitter</target>
+        <target state="final">Twitter</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.instagram.properties.label">
+      <trans-unit id="yellowpages2Company.element.instagram.properties.label" approved="yes">
         <source>Instagram</source>
-        <target state="needs-translation">Instagram</target>
+        <target state="final">Instagram</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.logo.properties.label">
+      <trans-unit id="yellowpages2Company.element.logo.properties.label" approved="yes">
         <source>Logo</source>
-        <target state="needs-translation">Logo</target>
+        <target state="final">Logo</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.logo.properties.elementDescription">
+      <trans-unit id="yellowpages2Company.element.logo.properties.elementDescription" approved="yes">
         <source>JPG or PNG, max. 4 MB</source>
-        <target state="needs-translation">JPG or PNG, max. 4 MB</target>
+        <target state="final">JPG oder PNG, max. 4 MB</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.image-1.properties.label">
+      <trans-unit id="yellowpages2Company.element.image-1.properties.label" approved="yes">
         <source>Image</source>
-        <target state="needs-translation">Image</target>
+        <target state="final">Bild</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.image-1.properties.elementDescription">
+      <trans-unit id="yellowpages2Company.element.image-1.properties.elementDescription" approved="yes">
         <source>JPG or PNG, max. 4 MB</source>
-        <target state="needs-translation">JPG or PNG, max. 4 MB</target>
+        <target state="final">JPG oder PNG, max. 4 MB</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.image-2.properties.label">
+      <trans-unit id="yellowpages2Company.element.image-2.properties.label" approved="yes">
         <source>Further image</source>
-        <target state="needs-translation">Further image</target>
+        <target state="final">Weiteres Bild</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.image-2.properties.elementDescription">
+      <trans-unit id="yellowpages2Company.element.image-2.properties.elementDescription" approved="yes">
         <source>JPG or PNG, max. 4 MB</source>
-        <target state="needs-translation">JPG or PNG, max. 4 MB</target>
+        <target state="final">JPG oder PNG, max. 4 MB</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.position.properties.label">
+      <trans-unit id="yellowpages2Company.element.position.properties.label" approved="yes">
         <source>Position on the map</source>
-        <target state="needs-translation">Position on the map</target>
+        <target state="final">Position auf der Karte</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.element.position.properties.elementDescription">
+      <trans-unit id="yellowpages2Company.element.position.properties.elementDescription" approved="yes">
         <source>Move the marker, if the position of your company is not correct.</source>
-        <target state="needs-translation">Move the marker, if the position of your company is not correct.</target>
+        <target state="final">Verschieben Sie die Markierung, wenn die Position Ihrer Firma nicht korrekt ist.</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.finisher.EmailToReceiver.subject">
+      <trans-unit id="yellowpages2Company.finisher.EmailToReceiver.subject" approved="yes">
         <source>A company record was created or edited</source>
-        <target state="needs-translation">A company record was created or edited</target>
+        <target state="final">Ein Firmeneintrag wurde erstellt oder bearbeitet</target>
       </trans-unit>
-      <trans-unit id="yellowpages2Company.finisher.FlashMessage.messageBody">
+      <trans-unit id="yellowpages2Company.finisher.FlashMessage.messageBody" approved="yes">
         <source>Your company was saved. It will be visible after it was activated by our team.</source>
-        <target state="needs-translation">Your company was saved. It will be visible after it was activated by our team.</target>
+        <target state="final">Ihre Firma wurde gespeichert. Sie wird sichtbar sein, nachdem sie von unserem Team aktiviert wurde.</target>
       </trans-unit>
     </body>
   </file>
