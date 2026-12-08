@@ -122,9 +122,9 @@
         <source>Map</source>
         <target state="final">Karte</target>
       </trans-unit>
-      <trans-unit id="pageBrowser">
+      <trans-unit id="pageBrowser" approved="yes">
         <source>Pagination</source>
-        <target state="translated">Paginierung</target>
+        <target state="final">Paginierung</target>
       </trans-unit>
       <trans-unit id="pageBrowser.first" approved="yes">
         <source>First</source>
@@ -188,73 +188,73 @@
 					<p>Sehr geehrter Administrator</p>
 					<p>Der Firmeneintrag %2$s (%1$s) wurde nun deaktiviert</p>]]></target>
       </trans-unit>
-      <trans-unit id="unauthorizedCompanyUser">
+      <trans-unit id="unauthorizedCompanyUser" approved="yes">
         <source>You are not allowed to edit company records that do not assigned to you.</source>
-        <target state="translated">Sie sind nicht berechtigt, Firmeneinträge zu bearbeiten, die Ihnen nicht zugewiesen sind.</target>
+        <target state="final">Sie sind nicht berechtigt, Firmeneinträge zu bearbeiten, die Ihnen nicht zugewiesen sind.</target>
       </trans-unit>
-      <trans-unit id="userGroupNotConfigured">
+      <trans-unit id="userGroupNotConfigured" approved="yes">
         <source>The user group, which is allowed to create companies, is not configured.</source>
-        <target state="translated">Die Benutzergruppe, die Unternehmen erstellen darf, ist nicht konfiguriert.</target>
+        <target state="final">Die Benutzergruppe, die Unternehmen erstellen darf, ist nicht konfiguriert.</target>
       </trans-unit>
-      <trans-unit id="pluginNeedsLogin">
+      <trans-unit id="pluginNeedsLogin" approved="yes">
         <source>Please log in to create or edit companies.</source>
-        <target state="translated">Bitte melden Sie sich an, um Unternehmen zu erstellen oder zu bearbeiten.</target>
+        <target state="final">Bitte melden Sie sich an, um Unternehmen zu erstellen oder zu bearbeiten.</target>
       </trans-unit>
-      <trans-unit id="notAllowedToCreate">
+      <trans-unit id="notAllowedToCreate" approved="yes">
         <source>You are not allowed to create companies.</source>
-        <target state="translated">Sie sind nicht berechtigt, Unternehmen zu erstellen.</target>
+        <target state="final">Sie sind nicht berechtigt, Unternehmen zu erstellen.</target>
       </trans-unit>
-      <trans-unit id="richText.openInNewTab">
+      <trans-unit id="richText.openInNewTab" approved="yes">
         <source>Open in a new tab</source>
-        <target state="translated">In neuem Tab öffnen</target>
+        <target state="final">In neuem Tab öffnen</target>
       </trans-unit>
-      <trans-unit id="email.form.greeting">
+      <trans-unit id="email.form.greeting" approved="yes">
         <source>Hello,</source>
-        <target state="translated">Hallo,</target>
+        <target state="final">Hallo,</target>
       </trans-unit>
-      <trans-unit id="email.form.edit">
+      <trans-unit id="email.form.edit" approved="yes">
         <source>Edit record</source>
-        <target state="translated">Datensatz bearbeiten</target>
+        <target state="final">Datensatz bearbeiten</target>
       </trans-unit>
-      <trans-unit id="email.form.activate">
+      <trans-unit id="email.form.activate" approved="yes">
         <source>Activate record</source>
-        <target state="translated">Datensatz wiederherstellen</target>
+        <target state="final">Datensatz wiederherstellen</target>
       </trans-unit>
-      <trans-unit id="email.form.values">
+      <trans-unit id="email.form.values" approved="yes">
         <source>These are the data of the created or edited record:</source>
-        <target state="translated">Dies sind die Daten des erstellten oder bearbeiteten Datensatzes:</target>
+        <target state="final">Dies sind die Daten des erstellten oder bearbeiteten Datensatzes:</target>
       </trans-unit>
-      <trans-unit id="errorAddressInvalid.body">
+      <trans-unit id="errorAddressInvalid.body" approved="yes">
         <source>The address you entered could not be found. Please check the spelling or provide more specific details (e.g., street number or zip code).</source>
-        <target state="translated">Die eingegebene Adresse konnte nicht gefunden werden. Bitte überprüfen Sie die Schreibweise oder geben Sie weitere Details an (z.B. Straßennummer oder Postleitzahl).</target>
+        <target state="final">Die eingegebene Adresse konnte nicht gefunden werden. Bitte überprüfen Sie die Schreibweise oder geben Sie weitere Details an (z.B. Straßennummer oder Postleitzahl).</target>
       </trans-unit>
-      <trans-unit id="confirmActivation.header">
+      <trans-unit id="confirmActivation.header" approved="yes">
         <source>Activate company</source>
-        <target state="translated">Firma aktivieren</target>
+        <target state="final">Firma aktivieren</target>
       </trans-unit>
-      <trans-unit id="confirmActivation.description">
+      <trans-unit id="confirmActivation.description" approved="yes">
         <source>Please check the company. It will be visible in frontend after the activation.</source>
-        <target state="needs-translation">Please check the company. It will be visible in frontend after the activation.</target>
+        <target state="final">Bitte überprüfen Sie die Firma. Sie wird nach der Aktivierung im Frontend angezeigt.</target>
       </trans-unit>
-      <trans-unit id="confirmActivation.address">
+      <trans-unit id="confirmActivation.address" approved="yes">
         <source>Address</source>
-        <target state="needs-translation">Address</target>
+        <target state="final">Adresse</target>
       </trans-unit>
-      <trans-unit id="confirmActivation.submit">
+      <trans-unit id="confirmActivation.submit" approved="yes">
         <source>Activate company</source>
-        <target state="needs-translation">Activate company</target>
+        <target state="final">Firma aktivieren</target>
       </trans-unit>
-      <trans-unit id="activation.success">
+      <trans-unit id="activation.success" approved="yes">
         <source>The company was activated and is now visible in frontend.</source>
-        <target state="needs-translation">The company was activated and is now visible in frontend.</target>
+        <target state="final">Das Unternehmen wurde aktiviert und ist nun im Frontend sichtbar.</target>
       </trans-unit>
-      <trans-unit id="activation.alreadyActivated">
+      <trans-unit id="activation.alreadyActivated" approved="yes">
         <source>The company is activated already.</source>
-        <target state="needs-translation">The company is activated already.</target>
+        <target state="final">Die Firma ist bereits aktiviert.</target>
       </trans-unit>
-      <trans-unit id="activation.invalidToken">
+      <trans-unit id="activation.invalidToken" approved="yes">
         <source>The company could not be activated. The link is invalid or the company does not exist anymore.</source>
-        <target state="needs-translation">The company could not be activated. The link is invalid or the company does not exist anymore.</target>
+        <target state="final">Die Firma konnte nicht aktiviert werden. Der Link ist ungültig oder die Firma existiert nicht mehr.</target>
       </trans-unit>
     </body>
   </file>
